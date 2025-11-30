@@ -11,8 +11,8 @@ A machine learning project using Pydantic for configuration and data validation,
 
 1. **Clone the repository** (if applicable):
 ```bash
-git clone <repository-url>
-cd sample-project
+git clone https://github.com/Dima806/sample_project_pydantic
+cd sample_project_pydantic
 ```
 
 2. **Install dependencies**:
@@ -20,11 +20,6 @@ cd sample-project
 Using uv:
 ```bash
 uv sync
-```
-
-Or install with pip if uv is not available:
-```bash
-pip install -e .
 ```
 
 ## Running the Project
@@ -45,11 +40,6 @@ This will:
 
 ```bash
 uv run pytest tests/
-```
-
-Or run with coverage:
-```bash
-uv run pytest tests/ --cov=models
 ```
 
 ### Code linting:
