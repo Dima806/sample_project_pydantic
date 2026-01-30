@@ -5,6 +5,7 @@ from models.trainer import ModelTrainer
 import warnings
 warnings.filterwarnings("ignore")
 
+
 def main():
     # Load and validate config
     config = TrainingConfig.from_yaml("config/training_config.yaml")

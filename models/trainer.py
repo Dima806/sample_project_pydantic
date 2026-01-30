@@ -57,14 +57,12 @@ class ModelTrainer:
             request.feature_3
         ]])[0]
 
-    @staticmethod
     def save_model(self, path: str = "model.pkl") -> None:
         """Save the trained model to a file using joblib."""
         os.makedirs(os.path.dirname(path) if os.path.dirname(path) else ".", exist_ok=True)
         joblib.dump(self.model, path)
         print(f"Model saved to {path}")
 
-    @staticmethod
     def load_model(path: str):
         """Load a trained model from a file."""
         model = joblib.load(path)
